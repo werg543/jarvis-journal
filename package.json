@@ -1,0 +1,27 @@
+{
+  "name": "jarvis-journal",
+  "version": "0.1.0",
+  "description": "Voice-narrated automated trade journaling. Talk while you trade; it transcribes, screenshots your chart on a mark, and writes a clean markdown journal.",
+  "type": "module",
+  "license": "MIT",
+  "scripts": {
+    "build": "tsc",
+    "typecheck": "tsc --noEmit",
+    "demo": "npm run build && node examples/demo.mjs"
+  },
+  "keywords": [
+    "trading",
+    "journal",
+    "tradingview",
+    "whisper",
+    "stt",
+    "voice"
+  ],
+  "devDependencies": {
+    "@types/node": "^22.0.0",
+    "typescript": "^5.5.0"
+  },
+  "dependencies": {
+    "screenshot-desktop": "^1.15.4"
+  }
+}

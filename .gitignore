@@ -1,0 +1,8 @@
+node_modules/
+dist/
+journal/
+demo-out/
+*.log
+.env
+.env.*
+!.env.example
